@@ -1,6 +1,7 @@
 # Cat Tracks: Time Tracker
 [Project Setup](Project-Setup.md)  
 [Database Schema](Database-Schema.md)  
+[Angular Frontend Update](Angular-Project.md)
 
 # General Project Information
 * This project is configured using .NET Core 3.1
