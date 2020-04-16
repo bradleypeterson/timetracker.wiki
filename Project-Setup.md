@@ -65,6 +65,19 @@ In the project directory enter the following command: `dotnet ef database update
 
 You should now be able to launch the application.
 
+## User Accounts to Login
+Three default accounts should be made with the `dotnet ef database update` command. Should you need to find specifics on the user accounts, see the EF Core seed extension methods.
+
+* Admin User
+  * Username: admin
+  * Password: Password1!
+* Instructor User
+  * Username: instructor
+  * Password: Password1!
+* Standard User
+  * Username: user
+  * Password: Password1!
+
 ## Issues with Setup
 If you run into any issues with the project setup make sure you understand how the system is working together.
  If you need to read up on one of the particular topics do so, we have done our best to provide as much
