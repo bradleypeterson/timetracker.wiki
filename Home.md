@@ -1,11 +1,12 @@
 # Cat Tracks: Time Tracker
 ## Table of Contents 
-| Chapter                                        | Description                                  |
-| ---------------------------------------------- | -------------------------------------------- |
-| [Project Vocabulary](Vocabulary)            | Terminology and names to know for the project   |
-| [Project Setup](Project-Setup)              | Initial project setup and information        |
-| [Database Schema](Database-Schema)          | What does the database look like             |
-| [Angular Frontend Update](Angular-Project)  | Our update to angular version 9.x            |
+| Chapter                                        | Description                                  
+| ---------------------------------------------- | -------------------------------------------- 
+| [Project Vocabulary](Vocabulary)               | Terminology and names to know for the project
+| [Project Setup](Project-Setup)                 | Initial project setup and information
+| [Database Schema](Database-Schema)             | What does the database schema look like
+| [Entity Framework](Entity-Framework)           | About the ORM for connecting to the database
+| [Angular Frontend Update](Angular-Project)     | Our update to angular version 9.x 
 
 ## General Project Information
 * This project is configured using .NET Core 3.1
