@@ -4,8 +4,11 @@ Here is information about the database and how it works.
 
 [Entity Framework Core]()  
 [Table Meanings and Info]()
+
 #Tables
+
 ##Users
+
 | PK | Name | Data Type | N | Description / Attributes |
 
 
