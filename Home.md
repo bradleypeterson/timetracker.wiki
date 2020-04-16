@@ -2,6 +2,7 @@
 ## Table of Contents 
 | Chapter                                        | Description                                  |
 | ---------------------------------------------- | -------------------------------------------- |
+| [Project Vocabulary](Vocabulary)            | Terminology and names to know for the project   |
 | [Project Setup](Project-Setup)              | Initial project setup and information        |
 | [Database Schema](Database-Schema)          | What does the database look like             |
 | [Angular Frontend Update](Angular-Project)  | Our update to angular version 9.x            |
