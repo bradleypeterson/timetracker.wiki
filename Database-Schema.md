@@ -7,8 +7,8 @@ Here is information about the database and how it works.
 [Tables]()
 [Users]()
 {|
-|- PK || Name || DataType || N || Description / Attributes
-|- Here is a row
+| PK || Name || DataType || N || Description / Attributes
+|- 
 |}
 
 [TimeTracker ERD]()
