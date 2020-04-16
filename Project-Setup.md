@@ -1,6 +1,7 @@
 # Project Setup
 ## Assumptions
 The following steps assume you:
+* YOU HAVE READ THE WIKI!
 * Have already cloned the repository
 * Are using Postgres as your Database
 * Are using docker as your database environment
