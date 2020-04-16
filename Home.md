@@ -7,6 +7,7 @@
 | [Database Schema](Database-Schema)             | What does the database schema look like
 | [Entity Framework](Entity-Framework)           | About the ORM for connecting to the database
 | [Angular Frontend Update](Angular-Project)     | Our update to angular version 9.x 
+| [Docker Documentation](Docker)                 | What is docker and how to use it
 
 ## General Project Information
 * This project is configured using .NET Core 3.1

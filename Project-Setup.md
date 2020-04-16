@@ -1,5 +1,5 @@
 # Project Setup
-## Project Setup
+## Assumptions
 The following steps assume you:
 * Have already cloned the repository
 * Are using Postgres as your Database
@@ -8,8 +8,8 @@ The following steps assume you:
 * Have an understanding of how to use your personal dev machine (windows, mac, linux)
 * Your repository is on the master branch
 
-### Windows
-#### System Requirements
+## Windows
+### System Requirements
 On windows you will need to make sure your system supports virtualization. This can be a setting in the bios and or a setting in the 
 `Turn Windows Features On or Off` setting of the control panel and enabling **ALL** Hyper-V settings. Another thing to consider is what
 Edition of windows you are running, if you are not running **Windows 10 Pro** you may run into issues with docker and virtualization. 
@@ -31,7 +31,7 @@ In the case that you do **not** have **Windows 10 Pro** you have several options
   
 Of the above options number 1 is the easiest and fastest to get setup, unless you are experienced with linux servers or servers in general this is the route I would recommend.
 
-#### Setup
+### Setup
 Navigate to your repository root directory and locate the `.env.default` file. 
 Duplicate this file in the repository root directory with the name `.env`.
 The `.env` file should **NEVER** be checked into git as it could contain application secrets (passwords for production, api keys, etc...). 
@@ -64,3 +64,23 @@ We do this using Entity Framework Core Code First Migrations.
 In the project directory enter the following command: `dotnet ef database update` this will bring the database located at the above connection string up-to-date with the migrations you have.
 
 You should now be able to launch the application.
+
+## Issues with Setup
+If you run into any issues with the project setup make sure you understand how the system is working together.
+ If you need to read up on one of the particular topics do so, we have done our best to provide as much
+ documentation as we can about the particular tools that we used within the project. But, we can only document so
+ much before we are basically reading verbatim from the docs of a given tool.  
+ 
+If you run into setup issues they are likely due to one of the following: 
+* The docker containers are not running
+* The database migrations have not been ran
+* You are attempting to use a user that does not yet exist (especially if you previously had the project working)
+* Your database connection strings are not configured for your specific environment, see the following files
+    * `appsettings.development.json` (development settings will override prod settings when in dev mode)
+    * `appsettings.json` (production settings)
+        * Be careful as these files can change due to commits from other developers. These files should **NOT** 
+          be `.gitignored` as they are used by the .NET runtime environment of our project a possible solution to
+          this issue is to create ignored scripts that are used by the dev environment and alter some of the runtime
+          settings, then ignore these files after changing the runtime and creating default files that will be checked
+          in to the version control repository.
+   

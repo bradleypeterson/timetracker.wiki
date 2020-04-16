@@ -9,3 +9,10 @@ This is general project and software development vocabulary that would be useful
 * EF Core = Entity Framework Core, this is also our ORM
 * Docker = Container Management Tool
 * Postgres = Database
+* CI = Continuous Integration
+* CD = Continuous Deployment
+* Environment Variable = This is a variable that is set at the Environment level, think `Path Variable`
+    * You can see most of these in the `System Properties Tool->Environment Variables` tool of windows. You can
+      easily get to this tool by typing `Environment Variables` into your windows search bar and selecting 
+      "Edit the system environment variables" control panel option. 
+        * In this window you will be provided with the user and system environment variables.
