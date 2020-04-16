@@ -1,9 +1,12 @@
 # Cat Tracks: Time Tracker
-[Project Setup](Project-Setup.md)  
-[Database Schema](Database-Schema.md)  
-[Angular Frontend Update](Angular-Project.md)
+## Table of Contents 
+| Chapter                                        | Description                                  |
+| ---------------------------------------------- | -------------------------------------------- |
+| [Project Setup](Project-Setup.md)              | Initial project setup and information        |
+| [Database Schema](Database-Schema.md)          | What does the database look like             |
+| [Angular Frontend Update](Angular-Project.md)  | Our update to angular version 9.x            |
 
-# General Project Information
+## General Project Information
 * This project is configured using .NET Core 3.1
 * We use git as our version control system
 * This project requires that your computer **MUST** support virtualization
