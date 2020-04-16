@@ -7,7 +7,11 @@ Here is information about the database and how it works.
 [Tables]()
 [Users]()
 {|
-| PK || Name || DataType || N || Description / Attributes
+! PK 
+! Name 
+! DataType 
+! N 
+!Description / Attributes
 |- 
 |}
 
