@@ -9,7 +9,7 @@ The frontend migration project had the goal of updating the look and feel of the
  as well as improve the maintainability of the project as a whole. We have create a framework in which to 
  assist in developing the project and create a good looking and easy to modify project. We have added a
  service that handles the authentication and route guards to prevent access to the existing pages. We have
- create a wrapper around the angular material table that allows for more flexability and selection of items.
+ create a wrapper around the angular material table that allows for more flexibility and selection of items.
  
 All of these features have been added to assist in updating and moving the project from the existing frontend
  in AngularJS (which will be deprecated on `June 30th of 2021`) as well as to help any new developers not familiar
