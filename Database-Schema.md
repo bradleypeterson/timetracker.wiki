@@ -12,6 +12,14 @@ Here is information about the database and how it works.
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- |
 
+# Cat Tracks: Time Tracker
+## Table of Contents 
+| Chapter                                        | Description                                  |
+| ---------------------------------------------- | -------------------------------------------- |
+| [Project Setup](Project-Setup)              | Initial project setup and information        |
+| [Database Schema](Database-Schema)          | What does the database look like             |
+| [Angular Frontend Update](Angular-Project)  | Our update to angular version 9.x            |
+
 
 [TimeTracker ERD]()
 ![timeCatsDatabaseERD](https://user-images.githubusercontent.com/46585509/79405848-b5a8b600-7f52-11ea-9c3b-8eca0397f52f.PNG)  
