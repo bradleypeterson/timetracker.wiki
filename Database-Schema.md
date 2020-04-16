@@ -12,9 +12,13 @@ Here is information about the database and how it works.
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- |
 
-# Cat Tracks: Time Tracker
-## Table of Contents 
-| Chapter                                        | Description                                  |
+# Tables
+## Users 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+|                                        | Description                                  |
 | ---------------------------------------------- | -------------------------------------------- |
 | [Project Setup](Project-Setup)              | Initial project setup and information        |
 | [Database Schema](Database-Schema)          | What does the database look like             |
