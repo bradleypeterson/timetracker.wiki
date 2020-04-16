@@ -5,12 +5,6 @@ Here is information about the database and how it works.
 [Entity Framework Core]()  
 [Table Meanings and Info]()
 
-#Tables
-
-##Users
-
-| PK | Name | Data Type | N | Description / Attributes |
-| --- | --- |
 
 # Tables
 ## Users 
@@ -18,11 +12,7 @@ Here is information about the database and how it works.
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
 
-|                                        | Description                                  |
-| ---------------------------------------------- | -------------------------------------------- |
-| [Project Setup](Project-Setup)              | Initial project setup and information        |
-| [Database Schema](Database-Schema)          | What does the database look like             |
-| [Angular Frontend Update](Angular-Project)  | Our update to angular version 9.x            |
+
 
 
 [TimeTracker ERD]()
