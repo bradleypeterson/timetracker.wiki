@@ -64,26 +64,3 @@ We do this using Entity Framework Core Code First Migrations.
 In the project directory enter the following command: `dotnet ef database update` this will bring the database located at the above connection string up-to-date with the migrations you have.
 
 You should now be able to launch the application.
-
-## Angular Documentation
-The following is information about Angular (not angularJS).
-
-Main documentation websites:
-* [How to setup your system](https://angular.io/guide/setup-local)
-* [Angular Official Tutorial](https://angular.io/tutorial/toh-pt0)
-* [Angular Google Material Design](https://material.angular.io/)
-* [Angular Style Guide and Best Practices](https://angular.io/guide/styleguide)
-
-## Entity Framework Documentation
-Best way to learn Entity Framework is just to start reading the docs on microsoft's web site and if you have access to Pluralsite check out courses by `Julie Lerman` (Leading Expert) or `Mosh Hamedani`
-* [EF Tutorial Site](https://www.entityframeworktutorial.net/efcore/entity-framework-core.aspx)
-* [General Microsoft Documentation](https://docs.microsoft.com/en-us/ef/core/)
-* [EF Migrations Documentation](https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli)
-  
-## Migration Documentation
-### Dealing with dates
-If you need to upgrade a string type to a `DateTime` in the dotnet entities refer to the following migrations and documentation for examples.
-
-* Migration: `TimeCats.web/Migrations/20200407192310_UpdateTimeCardToUseDateTime.cs`
-* [to_timestamp documentation](https://www.postgresqltutorial.com/postgresql-to_timestamp/)
-* [to_char documentation](https://www.postgresqltutorial.com/postgresql-to_char/)
