@@ -10,6 +10,7 @@ Here is information about the database and how it works.
 ##Users
 
 | PK | Name | Data Type | N | Description / Attributes |
+| --- | --- |
 
 
 [TimeTracker ERD]()
