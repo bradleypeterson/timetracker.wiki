@@ -2,9 +2,9 @@
 ## Table of Contents 
 | Chapter                                        | Description                                  |
 | ---------------------------------------------- | -------------------------------------------- |
-| [Project Setup](Project-Setup.md)              | Initial project setup and information        |
-| [Database Schema](Database-Schema.md)          | What does the database look like             |
-| [Angular Frontend Update](Angular-Project.md)  | Our update to angular version 9.x            |
+| [Project Setup](Project-Setup)              | Initial project setup and information        |
+| [Database Schema](Database-Schema)          | What does the database look like             |
+| [Angular Frontend Update](Angular-Project)  | Our update to angular version 9.x            |
 
 ## General Project Information
 * This project is configured using .NET Core 3.1
