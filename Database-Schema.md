@@ -7,7 +7,7 @@ Here is information about the database and how it works.
 
 # Tables
 * TimeCard System 
-  * Courses(#Courses)
+  * [Courses](#Courses)
   * Group
   * Project
   * TimeCard
