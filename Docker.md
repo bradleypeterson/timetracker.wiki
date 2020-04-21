@@ -100,6 +100,11 @@ Here are some useful commands to know for using docker. There are many more comm
 | `docker-compose down -v`                       | Stop any docker containers associated with your compose file as well as delete the associated volumes
 | `docker-compose build`                         | Builds any images associated with your compose file
 
+## Setting up Staging
+In the application root directory there is a file called `docker-compose.staging.yml` this file contains the needed docker configuration for the project. The configuration is used in conjunction with the `.env` file at the same level and the `appsettings.staging.json` file(s) at the project level. All of these files will need to be configured properly in order to launch the application on a staging server instance. 
+
+In the `docker-compose.staging.yml` file there is a build reference to a file called `Dockerfile` this is located at the project directory. The `Dockerfile` is a file that contains the needed build steps to create a custom docker container image. In short this file gathers the needed project file and runs a `dotnet publish` command on it which builds a production ready instance of the application at the specified output folder. This is then pulled into a container which contains the needed ASP.NET runtime environment and then configured. At that point the image is now pulled into the compose file and finished configuration and begins the launch process with the specific docker compose settings.
+
 ## Documentation and Links
 * [Docker Windows Setup Documentation](https://docs.docker.com/docker-for-windows/install/)
 * [Docker-Compose Windows Setup Documentation](https://docs.docker.com/compose/install/)
