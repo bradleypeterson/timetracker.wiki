@@ -46,3 +46,17 @@ While I could try and explain how to set up your system to work with Angular I f
 * [Angular Google Material Design](https://material.angular.io/)
 * [Angular Style Guide and Best Practices](https://angular.io/guide/styleguide)
 * [Angular CLI Documentation](https://angular.io/cli)
+
+## Photos of our UI 
+### Dashboard
+![Dashboard](https://user-images.githubusercontent.com/6379828/79822355-30f0da00-834e-11ea-80e9-9f7d22aba03e.png)
+
+### Add New Course
+![Courses/Add](https://user-images.githubusercontent.com/6379828/79822494-8331fb00-834e-11ea-9fa0-5f14f55effbf.png)
+
+### Course Details
+![Courses/course/:id](https://user-images.githubusercontent.com/6379828/79822538-a066c980-834e-11ea-8822-61244c0811bc.png)
+
+### Course List
+![Courses](https://user-images.githubusercontent.com/6379828/79822576-b70d2080-834e-11ea-8b10-bafd6d4ae57a.png)
+
