@@ -12,6 +12,11 @@ Here is information about the database and how it works.
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
+| PK | courseID | Int | | Course ID |
+| | instructorID | Int | | Instructor ID |
+| | courseName | Type | | Course Name |
+| | description | Type | | Course Description |
+| | isActive | Bool | | Active Course |
 
 ## Eval 
 
