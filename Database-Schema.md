@@ -1,12 +1,11 @@
 # Time Tracker Database schema
 
 We have chosen to use PostgreSQL Database as our current database provider. This may change in the future, but it allows us to get development off the ground until we get to the point where we know the exact database provider we will be working with. The database schema is generated using Entity Framework Core Code First Database Migrations, or in short Database Migrations. Each of the migration specifies how the queries that need to be ran to get the database to a specific point. You can learn more about this in our [Entity Framework Core](Entity-Framework) chapter.
+
 It is likely we will end up using SQL Server in the future. As if I remember correctly the Weber State databases are also on SQL Server so it would allow better compatibility there.
+
 The below documentation reflects the state of the database that we would like to get to not necessarily the current state of the database. To find the current state of the database look at the migrations and or connect to the database and generate a relationship diagram. Most tools can build diagrams from the database, I personally use DataGrip, however SSMS should be able to do that as well.
 
-Here is information about the database and how it works.
-
-* [Entity Framework Core](Entity-Framework)  
 * [Database Tables](#Tables)
 * [TimeTracker ERD](#TimeTracker-ERD)
 
