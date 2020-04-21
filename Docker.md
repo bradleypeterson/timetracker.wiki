@@ -67,7 +67,7 @@ In the case that you do **NOT** have **Windows 10 Pro** you have several options
 You may be able to use the linux commands or follow the documentation outlined in the docker docs (found below).
 
 ### Linux
-Linux is the easiest to setup. Just replace the below command with the one relevant to your distro.
+Linux is the easiest to setup. Just replace the below command with the one relevant to your distro. However, if you need a more current version of docker/docker-compose you may need to download it via their github project. This is due to the linux package repositories (such as for apt/yum/apk) are not always the latest version and can be several minor versions behind. See [**this link**](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-18-04) to help perform a download from the github repo.
 
 ```shell
 sudo apt install docker
