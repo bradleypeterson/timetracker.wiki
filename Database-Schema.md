@@ -23,7 +23,7 @@ Here is information about the database and how it works.
 
 ## Courses 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | courseID | Int | | Identity / Auto Increment column |
 | FK | instructorID | Int | | User ID |
@@ -33,7 +33,7 @@ Here is information about the database and how it works.
 
 ## Eval 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | evalID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
@@ -44,7 +44,7 @@ Here is information about the database and how it works.
 
 ## EvalTemplate 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | evalTemplateID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
@@ -52,7 +52,7 @@ Here is information about the database and how it works.
 
 ## EvalResponse 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | evalResponseID | Int | | Identity / Auto Increment column |
 | FK | evalID | Inst | | Evaluation ID |
@@ -61,7 +61,7 @@ Here is information about the database and how it works.
 
 ## EvalTemplateQuestion 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | evalTemplateQuestionID | Int | | Identity / Auto Increment column |
 | FK | evalTemplateID | Int | | Evaluation Template ID |
@@ -72,7 +72,7 @@ Here is information about the database and how it works.
 
 ## EvalTemplateQuestionCategory 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | evalTemplateQuestionCategoryID | Int | | Identity / Auto Increment column |
 | FK | evalTemplateID | Int | | Evaluation Template ID
@@ -81,7 +81,7 @@ Here is information about the database and how it works.
 
 ## Group 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | groupID | Int | | Identity / Auto Increment column |
 | FK | projectID | Int | | Project ID |
@@ -90,7 +90,7 @@ Here is information about the database and how it works.
 
 ## Project
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | projectID | Int | | Identity / Auto Increment column |
 | FK | courseID | Int | | Course ID |
@@ -100,7 +100,7 @@ Here is information about the database and how it works.
 
 ## Users 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | userID | Int | | Identity / Auto Increment column |
 | | username | Varchar(50) | | Name of the User Account |
@@ -112,7 +112,7 @@ Here is information about the database and how it works.
 
 ## TimeCard 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | timeID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
@@ -124,7 +124,7 @@ Here is information about the database and how it works.
 
 ## UserCourses 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | uCourseID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
@@ -132,7 +132,7 @@ Here is information about the database and how it works.
 
 ## UserGroups 
 
-| PK | Name | Data Type | N | Description / Attributes |
+| Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | uGroupID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
