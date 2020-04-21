@@ -3,10 +3,24 @@
 Here is information about the database and how it works.
 
 [Entity Framework Core](Entity-Framework)  
-[Table Meanings and Info]()
-
+[Table Meanings and Info](Tables)
 
 # Tables
+* TimeCard System 
+  * Courses
+  * Group
+  * Project
+  * TimeCard
+  * User
+  * UserCourse
+  * UserGroup
+
+* Evaluation System
+  * Eval
+  * EvalResponse
+  * EvalTemplate
+  * EvalTemplateQuestion
+  * EvalTemplateQuestionCategory
 
 ## Courses 
 
