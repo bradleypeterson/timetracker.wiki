@@ -8,19 +8,19 @@ Here is information about the database and how it works.
 # Tables
 * TimeCard System 
   * [Courses](#Courses)
-  * Group
-  * Project
-  * TimeCard
-  * User
-  * UserCourse
-  * UserGroup
+  * [Group](#Group)
+  * [Project](#Project)
+  * [TimeCard](#TimeCard)
+  * [User](#User)
+  * [UserCourse](#UserCourse)
+  * [UserGroup](#UserGroup)
 
 * Evaluation System
-  * Eval
-  * EvalResponse
-  * EvalTemplate
-  * EvalTemplateQuestion
-  * EvalTemplateQuestionCategory
+  * [Eval](#Eval)
+  * [EvalResponse](#EvalResponse)
+  * [EvalTemplate](#EvalTemplate)
+  * [EvalTemplateQuestion](#EvalTemplateQuestion)
+  * [EvalTemplateQuestionCategory](#EvalTemplateQuestionCategory)
 
 ## Courses 
 
@@ -28,9 +28,9 @@ Here is information about the database and how it works.
 | --- | --- | --- | --- | --- |
 | PK | courseID | Int | | Identity / Auto Increment column |
 | FK | instructorID | Int | | User ID |
-| FK | courseName | nvarchar(50) | | Course Name |
-| | description | nvarchar(MAX) | N | Course Description |
-| | isActive | bit | | Active Course |
+| FK | courseName | Nvarchar(50) | | Course Name |
+| | description | Nvarchar(MAX) | N | Course Description |
+| | isActive | Bit | | Active Course |
 
 ## Eval 
 
