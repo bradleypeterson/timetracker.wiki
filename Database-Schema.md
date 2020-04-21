@@ -7,11 +7,68 @@ Here is information about the database and how it works.
 
 
 # Tables
+
+## Courses 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## Eval 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## EvalTemplate 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## EvalResponse 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## EvalTemplateQuestion 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## EvalTemplateQuestionCategory 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+
+
+## Group 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## Project
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
 ## Users 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
 
+## TimeCard 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## UserCourses 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
+
+## UserGroups 
+
+| PK | Name | Data Type | N | Description / Attributes |
+| --- | --- | --- | --- | --- |
 
 
 
