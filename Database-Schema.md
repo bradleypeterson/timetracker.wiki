@@ -3,6 +3,8 @@
 Here is information about the database and how it works.
 
 [Entity Framework Core](Entity-Framework)  
+[Database Tables](#Tables)
+[TimeTracker ERD](#TimeTracker-ERD)
 
 # Tables
 * TimeCard System 
@@ -29,7 +31,7 @@ Here is information about the database and how it works.
 | FK | instructorID | Int | | User ID |
 | FK | courseName | Nvarchar(50) | | Course Name |
 | | description | Nvarchar(MAX) | N | Course Description |
-| | isActive | Bit | | Active Course |
+| | isActive | Bit | | Active Course, Default: 1 |
 
 ## Eval 
 
@@ -55,7 +57,7 @@ Here is information about the database and how it works.
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | evalResponseID | Int | | Identity / Auto Increment column |
-| FK | evalID | Inst | | Evaluation ID |
+| FK | evalID | Int | | Evaluation ID |
 | FK | evalTemplateQuestionID | Int | | Evaluation Template Question ID |
 | FK | userID | Int | | User ID |
 
@@ -140,5 +142,5 @@ Here is information about the database and how it works.
 
 
 
-[TimeTracker ERD]()
+# TimeTracker ERD
 ![timeCatsDatabaseERD](https://user-images.githubusercontent.com/46585509/79405848-b5a8b600-7f52-11ea-9c3b-8eca0397f52f.PNG)  
