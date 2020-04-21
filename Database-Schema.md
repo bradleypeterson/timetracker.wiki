@@ -22,27 +22,26 @@ Here is information about the database and how it works.
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | evalID | Int | | Evaluation ID |
+| PK | evalID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
 | FK | groupID | Int | | Group ID |
 | FK | evalTemplateID | Int | | Evaluation Template ID |
 | | number | Int | N | Evaluation Number |
-| | isComplete | Bool | | Is/IsNot Complete |
+| | isComplete | Bit | | Is/IsNot Complete, default: 0 |
 
 ## EvalTemplate 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | evalTemplateID | Int | | Evaluation Template ID |
+| PK | evalTemplateID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
-| | templateName | Type | | Evaluation Template Name |
-
+| | templateName | Varchar(50) | N | Evaluation Template Name |
 
 ## EvalResponse 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | evalResponseID | Int | | Evaluation Response ID |
+| PK | evalResponseID | Int | | Identity / Auto Increment column |
 | FK | evalID | Inst | | Evaluation ID |
 | FK | evalTemplateQuestionID | Int | | Evaluation Template Question ID |
 | FK | userID | Int | | User ID |
@@ -51,70 +50,70 @@ Here is information about the database and how it works.
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | evalTemplateQuestionID | Int | | Evaluation Template Question ID |
+| PK | evalTemplateQuestionID | Int | | Identity / Auto Increment column |
 | FK | evalTemplateID | Int | | Evaluation Template ID |
 | FK | evalTemplatQuestionCategoryID | Int | | Evaluation Template Question Category ID |
-| | questionType | Type | N | Question Type |
-| | questionText | Type | N | Question Body |
+| | questionType | Varchar(50) | N | Question Type |
+| | questionText | Varchar(MAX) | N | Question Body |
 | | number | Int | N | Number |  
 
 ## EvalTemplateQuestionCategory 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | evalTemplateQuestionCategoryID | Int | | Eval Template Question Category ID |
+| PK | evalTemplateQuestionCategoryID | Int | | Identity / Auto Increment column |
 | FK | evalTemplateID | Int | | Evaluation Template ID
-| | categoryName | Type | N | Question Category |
+| | categoryName | Varchar(50) | N | Question Category |
 
 
 ## Group 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | groupID | Int | | Group ID |
+| PK | groupID | Int | | Identity / Auto Increment column |
 | FK | projectID | Int | | Project ID |
 | FK | evalID | Int | N | Evaluation ID |
-| | groupName | Type | | Group Name |
+| | groupName | Varchar(50) | N | Group Name |
 
 ## Project
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | projectID | Int | | Project ID |
+| PK | projectID | Int | | Identity / Auto Increment column |
 | FK | courseID | Int | | Course ID |
-| | projectName | Type | | Name of the Project |
-| | description | Type | N | Description of the Project |
-| | isActive | Bool | | Active/Inactive Project |
+| | projectName | Varchar(50) | N | Name of the Project |
+| | description | Varchar(MAX) | N | Description of the Project |
+| | isActive | Bit | | Active/Inactive Project, default: 1 |
 
 ## Users 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | userID | Int | | User ID |
-| | username | Type | | Name of the User Account |
-| | password | Type | | Users' Password |
-| | firstName | Type | N | Users' First Name |
-| | lastName | Type | N | Users' Last Name |
-| | type | char | | User Account Type: U, A, I |
-| | isActive | Bool | | Active/Inactive User |
+| PK | userID | Int | | Identity / Auto Increment column |
+| | username | Varchar(50) | | Name of the User Account |
+| | password | Varchar(255) | | Users' Password |
+| | firstName | Varchar(50) | N | Users' First Name |
+| | lastName | Varchar(50) | N | Users' Last Name |
+| | type | Char | | User Account Type: U, A, I |
+| | isActive | Bit | | Active/Inactive User, default: 1 |
 
 ## TimeCard 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | timeID | Int | | Timecard ID |
+| PK | timeID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
 | FK | groupID | Int | | Group ID |
-| | timeIn | DATETIME | | Time In Timestamp |
-| | timeOut | DATETIME | N | Time Out Timestamp |
-| | description | Type | N | Description of work |
-| | isEdited | Bool | | Timecard is edited after stamp |
+| | timeIn | Datetime | | Time In Timestamp |
+| | timeOut | Datetime | N | Time Out Timestamp |
+| | description | Varchar(MAX) | N | Description of work |
+| | isEdited | Bit | | Timecard is edited after stamp, default: 0 |
 
 ## UserCourses 
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | uCourseID | Int | | User Course ID |
+| PK | uCourseID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
 | FK | courseID | Int | | Course ID |
 
@@ -122,7 +121,7 @@ Here is information about the database and how it works.
 
 | PK | Name | Data Type | N | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | uGroupID | Int | | User Group ID |
+| PK | uGroupID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
 | FK | groupID | Int | | Group ID | 
 
