@@ -1,1 +1,64 @@
 Here are some screen shots
+
+# Administrator Single Course View
+
+![Course](https://user-images.githubusercontent.com/46585509/80033132-70800900-84a9-11ea-8e0e-81c4ed20cd39.PNG)
+
+This screenshot shows a single Course Page from the administrators view. On the left all active projects are listed. A toggle will show all inactive projects for the course. On the right all students that have joined the course are listed. In administrator view the instructor/administrator must accept the student into the course to allow access.
+
+# Student Single Course View
+
+![CourseJoinRequest](https://user-images.githubusercontent.com/46585509/80033154-7a097100-84a9-11ea-93cc-5cd9fc68de7c.PNG)
+
+This screenshot shows the student view for a single course. At this time the student cannot see any information about the course as the instructor/administrator needs to approve their join request.
+
+# Login Page
+
+![Login](https://user-images.githubusercontent.com/46585509/80033177-7d046180-84a9-11ea-9eb1-cee72ec4543c.PNG)
+
+This screenshot shows the home page where a user can log into the system or register as a new user.
+
+# Login - Incorrect Username/Password
+
+![LoginBad](https://user-images.githubusercontent.com/46585509/80033180-7fff5200-84a9-11ea-8184-9075dcd9d74a.PNG)
+
+This screenshot shows the home page where a user incorrectly entered their user name or password. The system is setup so the user cannot retrieve or reset their password from this page. They will need to contact the administrator for help doing that.
+
+# Group Project - New/Empty Project
+
+![ProjectEmpty](https://user-images.githubusercontent.com/46585509/80033190-8261ac00-84a9-11ea-9eab-1044be6873eb.PNG)
+
+This screenshot shows an empty project. Once a user sets a timestamp with the "Start Time" button a screen will generate comparing all of the time spent on a project. Please see below for the same page with more users with clocked time.
+
+# Group Project - Clocked Project
+
+![ProjectWithTime](https://user-images.githubusercontent.com/46585509/80033203-85f53300-84a9-11ea-9d3c-4cc2f38180df.PNG)
+
+This screenshot shows a project with clocked time. The upper right shows all of the users assigned to the project. It also has a toggle that will show any inactive users for the project. This will be helpful if a project goes past the semester and new users take it over. It will log who worked on the project previously. It also gives an user the ability to leave the group. Buttons have been added for the next leg in the project to add an evaluation feature to the system so students can complete a snap evaluation for their group/project. As of this point the buttons go no where. The circle graph on the left will change accordingly as more time for the group is added to the project. 
+
+The bottom half of the screen shows the time information for the project. All time punches are listed alphabetically and are grouped by user. The user only has the ability to delete their own time punches. Time can be edited after the timestamp is created, but it will flag as being edited. Lastly, this screen shows the "End Time" button where the "Start Time" was since the system is waiting for a out timestamp.
+
+# Register a new User
+
+![Registar](https://user-images.githubusercontent.com/46585509/80033215-8a215080-84a9-11ea-9aaf-fb9cc1bbe5af.PNG)
+
+This screenshot shows the information needed to create a new user. All users are created as a student. The account will need to be updated after creation by the administrator if the user is an Admin or an Instructor. The system will not Register without all information entered above the submit button. The user has the opportunity to cancel creating a new account and will be redirected to the login page. Behind the scenes the system is creating salt and will hash the password with the server.
+
+# Register - Successful Creation
+
+![RegistarSuccess](https://user-images.githubusercontent.com/46585509/80033226-8e4d6e00-84a9-11ea-9c9d-e65ae3066922.PNG)
+
+This screenshot shows the Dashboard after the account has been successfully created. This view is the student view that is very restricted. They have the ability to update their own information and can view the courses.
+
+# Users - View All Users
+
+![Users](https://user-images.githubusercontent.com/46585509/80033236-91e0f500-84a9-11ea-928c-2faebf9f2064.PNG)
+
+This screenshot shows the administrator view that will list out all users in the system. The active checkbox will only allow active students access to the system. The user type can be modified by the drop down boxes on the right.
+
+# Users - Single User View
+
+![UsersStudent](https://user-images.githubusercontent.com/46585509/80033243-94dbe580-84a9-11ea-9035-8f49877f27f2.PNG)
+
+This screenshot shows the in user information in the student view. The user can update their name, username, and password. In student view the user cannot toggle the active checkbox or the user type drop down box. In administrator/instructor view these can be changed.
+
