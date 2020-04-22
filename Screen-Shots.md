@@ -1,6 +1,6 @@
 # AngularJS Screenshots
 
-* [Login - Home Page](# Login - Home Page)
+* [Home Page](# Home-Page)
 * [Login - Incorrect Username/Password](# Login - Incorrect Username/Password)
 * [Register - New User](# Register - New User)
 * [Register - Successful Creation](# Register - Successful Creation)
@@ -13,7 +13,7 @@
 
 ___
 
-## Login - Home Page
+## Home Page
 
 ![Login](https://user-images.githubusercontent.com/46585509/80033177-7d046180-84a9-11ea-9eb1-cee72ec4543c.PNG)
 
