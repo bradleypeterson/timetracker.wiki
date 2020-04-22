@@ -1,15 +1,15 @@
 # AngularJS Screenshots
 
-* [Home Page](# Home-Page)
-* [Login - Incorrect Username/Password](# Login - Incorrect Username/Password)
-* [Register - New User](# Register - New User)
-* [Register - Successful Creation](# Register - Successful Creation)
-* [Users - View All Users](# Users - View All Users)
-* [Users - Single User View](# Users - Single User View)
-* [Administrator Single Course View](# Administrator Single Course View)
-* [Student Single Course View](# Student Single Course View)
-* [Group Project - New/Empty Project](# Group Project - New/Empty Project)
-* [Group Project - Clocked Project](# Group Project - Clocked Project)
+* [Home Page](#Home-Page)
+* [Login Incorrect Username/Password](#Login-Incorrect-Username/Password)
+* [Register New User](#Register-New-User)
+* [Register Successful Creation](#Register-Successful-Creation)
+* [View All Users](#View-All-Users)
+* [Single User View](#Single-User-View)
+* [Administrator Single Course View](#Administrator-Single-Course-View)
+* [Student Single Course View](#Student-Single-Course-View)
+* [Group Project - New/Empty Project](#Group-Project-New/Empty-Project)
+* [Group Project - Clocked Project](#Group-Project-Clocked-Project)
 
 ___
 
@@ -21,7 +21,7 @@ This screenshot shows the home page where a user can log into the system or regi
 
 ___
 
-## Login - Incorrect Username/Password
+## Login Incorrect Username/Password
 
 ![LoginBad](https://user-images.githubusercontent.com/46585509/80033180-7fff5200-84a9-11ea-8184-9075dcd9d74a.PNG)
 
@@ -29,7 +29,7 @@ This screenshot shows the home page where a user incorrectly entered their user 
 
 ___
 
-## Register - New User
+## Register New User
 
 ![Registar](https://user-images.githubusercontent.com/46585509/80033215-8a215080-84a9-11ea-9aaf-fb9cc1bbe5af.PNG)
 
@@ -37,7 +37,7 @@ This screenshot shows the information needed to create a new user. All users are
 
 ___
 
-## Register - Successful Creation
+## Register Successful Creation
 
 ![RegistarSuccess](https://user-images.githubusercontent.com/46585509/80033226-8e4d6e00-84a9-11ea-9c9d-e65ae3066922.PNG)
 
@@ -46,7 +46,7 @@ This screenshot shows the Dashboard after the account has been successfully crea
 ___
 
 
-## Users - View All Users
+## View All Users
 
 ![Users](https://user-images.githubusercontent.com/46585509/80033236-91e0f500-84a9-11ea-928c-2faebf9f2064.PNG)
 
@@ -54,7 +54,7 @@ This screenshot shows the administrator view that will list out all users in the
 
 ___
 
-## Users - Single User View
+## Single User View
 
 ![UsersStudent](https://user-images.githubusercontent.com/46585509/80033243-94dbe580-84a9-11ea-9035-8f49877f27f2.PNG)
 
@@ -78,7 +78,7 @@ This screenshot shows the student view for a single course. At this time the stu
 
 ___
 
-## Group Project - New/Empty Project
+## Group Project New/Empty Project
 
 ![ProjectEmpty](https://user-images.githubusercontent.com/46585509/80033190-8261ac00-84a9-11ea-9eab-1044be6873eb.PNG)
 
@@ -86,7 +86,7 @@ This screenshot shows an empty project. Once a user sets a timestamp with the "S
 
 ___
 
-## Group Project - Clocked Project
+## Group Project Clocked Project
 
 ![ProjectWithTime](https://user-images.githubusercontent.com/46585509/80033203-85f53300-84a9-11ea-9d3c-4cc2f38180df.PNG)
 
