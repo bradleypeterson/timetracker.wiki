@@ -71,13 +71,13 @@ Three default accounts should be made with the `dotnet ef database update` comma
 
 * Admin User
   * Username: admin
-  * Password: Password1!
+  * Password: Password!
 * Instructor User
   * Username: instructor
-  * Password: Password1!
+  * Password: Password!
 * Standard User
   * Username: user
-  * Password: Password1!
+  * Password: Password!
 
 ## Issues with Setup
 If you run into any issues with the project setup make sure you understand how the system is working together.
