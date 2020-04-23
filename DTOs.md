@@ -1,5 +1,3 @@
-# DTOs
-
 ## What They Are
 The Data Transfer Objects (DTOs) are used to pass data between the server and client. They have all the same data members as the models, but they are not strictly coupled to the models, so a DTO can be modified as needed without changing the actual entity.
 
