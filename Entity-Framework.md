@@ -1,14 +1,45 @@
 ﻿# Entity Framework
-## About
+## Just a note
+Honestly guys while I can talk all day about Entity Framework it really wont do it justice or help you understand besides 
+ maybe at a very high level. You will just need to start learning about it and using it to gain a true understanding of 
+ what it will do for you. At the bottom of this document I have included several links to resources that are incredibly 
+ helpful to learn what EF Core is and does. Even if you don't understand it fully it will help you be more prepared for 
+ what we in the Industry generally use to connect with databases. While you wont always use a tool like Entity, the 
+ patterns used by it will help you understand better practices to use when you don't have the benefit of an ORM at your 
+ disposal. 
+
+With that being said lets dive in and I will do my best to explain what EF Core is and how to use it.
+
+## What Is Entity Framework
+Essentially Entity Framework is a database access tool. It will automatically map tables to what are known as entities. 
+ These entities are a representation of what the database tables would look like if they were objects. It will then use C# 
+ attributes to denote additional meta data about each of the properties (columns in the database) and will apply those 
+ settings to the next migration ([learn more about migrations](#building-migrations)). Entity Framework uses these 
+ mappings and allows you to save data and retrieve data to and from your database using code rather than sql. While this 
+ means that you can take a performance hit at times for the most part the development time saved and the ease of use make 
+ this worth it. 
+
 Entity Framework is an ORM or Object Relational Mapper. It is similar to that of NHibernate
  for C# or Hibernate for Java. The purpose of Entity Framework or as I will call it from now on EF, 
  is to remove the complexity of dealing with tying objects from your backend to your database. As this 
  is rather difficult to do given a Relational database is not meant to model how your application uses
  data but rather to model the relationships of the data you will be using in your Domain of knowledge.
 
-This is accomplished by creating what are known as Entities. Entities are effectively POCOS 
+This is accomplished by creating what are known as Entities. Entities are effectively **POCOS**
  (Plain Old C# Objects) this means that they should not have functions or methods to handle business
  logic inside of them. You would instead move that business logic into a Domain object.
+
+## Why are we using it
+We are using EF Core so that we do not need to worry about building manual sql queries to deal with the database. As well 
+ as make it far easier for new developers to be on boarded. The on boarding process becomes much easier due to being able 
+ to run migrations which allow us to take a existing database connection (there doesn't need to be an existing database on 
+ the other end, just a connection to a database server) and build a database with all of the needed schema and seed data 
+ that the system would require. This way a new developer only needs to run a single command on their environment and they 
+ will have a database up and running without needing to deal with sql at all. In the end this will make your life easier 
+ and allow you to rapidly iterate changes without being affrade of needing to change how the existing database schema 
+ works. 
+
+
  
 ## Things to know about our version
 We are using the SQL Adapter for PostgreSQL which is a database similar to that of MySQL. However, it
