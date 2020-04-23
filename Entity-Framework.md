@@ -49,7 +49,14 @@ We are using the SQL Adapter for PostgreSQL which is a database similar to that 
  current web server instance. This can be done using the repository pattern possibly with the Unit of 
  Work pattern. 
  
-## Building Migrations
+## Migrations
+### What are they
+A migration in the context of EF Core is a class with a name and unique identifier associated to it. This class is specifically designed to speak the language of EF Core's SQL mapping language. It represents a path or node on the way to a specific state of the database. Each migration represents the state of the database at that moment in time. Each migration will contain the needed information to go from the previous migration "up" to its state as well as back "down" to the state just before. Now you might wonder wont that make a migration complex and filled with a lot of data about the database, well you would be correct and in fact are very correct. Database migrations can quickly become overwhelming to work with which is why it is generally a very good practice to make a small change and then build a migration. 
+
+For example:  
+When needing to update a date from an string to a date and make it required. You should first make the change going from a string to a date, this is now one migration. Then you would make a migration for making the date required. The reasons for this are, that you keep the migration size smaller, and you make it easier for you to determine where a change failed. This means that finding problems in your database schema become much easier as you aren't looking at 50 different changes just one or two. 
+
+### Building Migrations
 When building a new migration keep in mind that there are 2 important functions in every migration for EF Core.
  Those functions are the `Up` and `Down` functions. The `Up` function brings the database *Up* to the
  state of the migration that it is a part of. The `Down` function will undo any changes made in the 
