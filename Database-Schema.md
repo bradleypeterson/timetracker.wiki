@@ -117,17 +117,17 @@ ___
 | | type | Char | | User Account Type: U, A, I |
 | | isActive | Bit | | Active/Inactive User, default: 1 |
 
-## TimeCard 
+## TimeCards 
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | timeID | Int | | Identity / Auto Increment column |
+| PK | timeslotID| Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
 | FK | groupID | Int | | Group ID |
-| | timeIn | Datetime | | Time In Timestamp |
-| | timeOut | Datetime | N | Time Out Timestamp |
-| | description | Varchar(MAX) | N | Description of work |
-| | isEdited | Bit | | Timecard is edited after stamp, default: 0 |
+| | timeIn | Datetime | | Time In,Timestamp with timezone|
+| | timeOut | Datetime? | Y | Optional Time Out, Timestamp with timezone|
+| | description | Varchar(MAX) |  | Description of work |
+| | createdOn| Datetime | | Time card was created, Timestamp with timezeon |
 
 ## UserCourses 
 
