@@ -105,6 +105,9 @@ In the application root directory there is a file called `docker-compose.staging
 
 In the `docker-compose.staging.yml` file there is a build reference to a file called `Dockerfile` this is located at the project directory. The `Dockerfile` is a file that contains the needed build steps to create a custom docker container image. In short this file gathers the needed project file and runs a `dotnet publish` command on it which builds a production ready instance of the application at the specified output folder. This is then pulled into a container which contains the needed ASP.NET runtime environment and then configured. At that point the image is now pulled into the compose file and finished configuration and begins the launch process with the specific docker compose settings.
 
+## Reverting Your Database
+
+
 ## Documentation and Links
 * [Docker Windows Setup Documentation](https://docs.docker.com/docker-for-windows/install/)
 * [Docker-Compose Windows Setup Documentation](https://docs.docker.com/compose/install/)
