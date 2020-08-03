@@ -35,7 +35,7 @@ ___
 | PK | courseID | Int | | Identity / Auto Increment column |
 | FK | instructorID | Int | | User ID |
 | FK | courseName | Nvarchar(50) | | Course Name |
-| | description | Nvarchar(MAX) | N | Course Description |
+| | description | Nvarchar(MAX) | Y | Course Description |
 | | isActive | Bit | | Active Course, Default: 1 |
 
 ## Eval 
@@ -46,7 +46,7 @@ ___
 | FK | userID | Int | | User ID |
 | FK | groupID | Int | | Group ID |
 | FK | evalTemplateID | Int | | Evaluation Template ID |
-| | number | Int | N | Evaluation Number |
+| | number | Int | Y | Evaluation Number |
 | | isComplete | Bit | | Is/IsNot Complete, default: 0 |
 
 ## EvalTemplate 
@@ -55,7 +55,7 @@ ___
 | --- | --- | --- | --- | --- |
 | PK | evalTemplateID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
-| | templateName | Varchar(50) | N | Evaluation Template Name |
+| | templateName | Varchar(50) | Y | Evaluation Template Name |
 
 ## EvalResponse 
 
@@ -73,9 +73,9 @@ ___
 | PK | evalTemplateQuestionID | Int | | Identity / Auto Increment column |
 | FK | evalTemplateID | Int | | Evaluation Template ID |
 | FK | evalTemplatQuestionCategoryID | Int | | Evaluation Template Question Category ID |
-| | questionType | Varchar(50) | N | Question Type |
-| | questionText | Varchar(MAX) | N | Question Body |
-| | number | Int | N | Number |  
+| | questionType | Varchar(50) | Y | Question Type |
+| | questionText | Varchar(MAX) | Y | Question Body |
+| | number | Int | Y | Number |  
 
 ## EvalTemplateQuestionCategory 
 
@@ -83,7 +83,7 @@ ___
 | --- | --- | --- | --- | --- |
 | PK | evalTemplateQuestionCategoryID | Int | | Identity / Auto Increment column |
 | FK | evalTemplateID | Int | | Evaluation Template ID
-| | categoryName | Varchar(50) | N | Question Category |
+| | categoryName | Varchar(50) | Y | Question Category |
 
 
 ## Group 
@@ -92,8 +92,8 @@ ___
 | --- | --- | --- | --- | --- |
 | PK | groupID | Int | | Identity / Auto Increment column |
 | FK | projectID | Int | | Project ID |
-| FK | evalID | Int | N | Evaluation ID |
-| | groupName | Varchar(50) | N | Group Name |
+| FK | evalID | Int | Y | Evaluation ID |
+| | groupName | Varchar(50) | Y | Group Name |
 
 ## Project
 
@@ -101,8 +101,8 @@ ___
 | --- | --- | --- | --- | --- |
 | PK | projectID | Int | | Identity / Auto Increment column |
 | FK | courseID | Int | | Course ID |
-| | projectName | Varchar(50) | N | Name of the Project |
-| | description | Varchar(MAX) | N | Description of the Project |
+| | projectName | Varchar(50) | Y | Name of the Project |
+| | description | Varchar(MAX) | Y | Description of the Project |
 | | isActive | Bit | | Active/Inactive Project, default: 1 |
 
 ## Users 
@@ -112,8 +112,8 @@ ___
 | PK | userID | Int | | Identity / Auto Increment column |
 | | username | Varchar(50) | | Name of the User Account |
 | | password | Varchar(255) | | Users' Password |
-| | firstName | Varchar(50) | N | Users' First Name |
-| | lastName | Varchar(50) | N | Users' Last Name |
+| | firstName | Varchar(50) | Y | Users' First Name |
+| | lastName | Varchar(50) | Y | Users' Last Name |
 | | type | Char | | User Account Type: U, A, I |
 | | isActive | Bit | | Active/Inactive User, default: 1 |
 
