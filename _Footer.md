@@ -1,0 +1,1 @@
+[PDF link for User Role Documentation](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:ac8efb7e-dd08-4149-9d01-5b8088596cd3)
