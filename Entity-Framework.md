@@ -90,6 +90,18 @@ the Microsoft documentation.
 | `dotnet ef database update [id]`     | Update database in connection string to latest migration available or [id] if supplied
 | `dotnet ef migrations remove`        | Removes the most resent migration if it has not yet been applied to database
 
+##Example:
+You may use the command line (.NET core CLI) to create and add a migration. In order to update the database you must make changes in the project and do a migration.
+
+For example, if you wanted to add an email column to the Users table you would go into the Users model within the project and add the column. Ensure the column will be mapped. Now in order to see this transferred over into your database you will need to add a migration by running: 
+dotnet ef migrations add MIGRATIONNAME
+To update the database to reflect the changes run this command: 
+dotnet ef database update
+
+This is an additional resource that can has a more detailed information and examples.   
+https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli
+
+
 ## Learn More
 Best way to learn Entity Framework is just to start reading the docs on microsoft's web site and if you have access to
  Pluralsite check out courses by `Julie Lerman` (The Leading Expert) or `Mosh Hamedani`.
