@@ -33,12 +33,12 @@ ___
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | courseID | Int | | Identity / Auto Increment column |
-| FK | instructorID | Int | | User ID |
+| FK | InstructorID | Int | | User ID |
 | FK | courseName | Nvarchar(50) | | Course Name |
 | | description | Nvarchar(MAX) | Y | Course Description |
-| | isActive | Bit | | Active Course, Default: 1 |
+| | isActive | boolean | | Active Course, Default: 1 |
 
-## Eval 
+## Eval (Not yet implemented)
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ ___
 | | number | Int | Y | Evaluation Number |
 | | isComplete | Bit | | Is/IsNot Complete, default: 0 |
 
-## EvalTemplate 
+## EvalTemplate (Not yet implemented)
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ ___
 | FK | userID | Int | | User ID |
 | | templateName | Varchar(50) | Y | Evaluation Template Name |
 
-## EvalResponse 
+## EvalResponse (Not yet implemented)
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ ___
 | FK | evalTemplateQuestionID | Int | | Evaluation Template Question ID |
 | FK | userID | Int | | User ID |
 
-## EvalTemplateQuestion 
+## EvalTemplateQuestion (Not yet implemented)
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ ___
 | | questionText | Varchar(MAX) | Y | Question Body |
 | | number | Int | Y | Number |  
 
-## EvalTemplateQuestionCategory 
+## EvalTemplateQuestionCategory (Not yet implemented)
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -86,24 +86,26 @@ ___
 | | categoryName | Varchar(50) | Y | Question Category |
 
 
-## Group 
+## Groups 
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | groupID | Int | | Identity / Auto Increment column |
 | FK | projectID | Int | | Project ID |
-| FK | evalID | Int | Y | Evaluation ID |
+| FK | evalID | Int | Y | Evaluation ID (Not yet implemented) |
 | | groupName | Varchar(50) | Y | Group Name |
+| | isActive | boolean| | Active/Inactive Project, default: true |
 
-## Project
+
+## Projects
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | projectID | Int | | Identity / Auto Increment column |
-| FK | courseID | Int | | Course ID |
+| FK | CourseID | Int | | Course ID |
 | | projectName | Varchar(50) | Y | Name of the Project |
 | | description | Varchar(MAX) | Y | Description of the Project |
-| | isActive | Bit | | Active/Inactive Project, default: 1 |
+| | isActive | boolean| | Active/Inactive Project, default: true |
 
 ## Users 
 
@@ -114,8 +116,9 @@ ___
 | | password | Varchar(255) | | Users' Password |
 | | firstName | Varchar(50) | Y | Users' First Name |
 | | lastName | Varchar(50) | Y | Users' Last Name |
-| | type | Char | | User Account Type: U, A, I |
-| | isActive | Bit | | Active/Inactive User, default: 1 |
+| | type | Char | | User Account Type: U(user), A(admin), I(instructor) |
+| | isActive | boolean| | Active/Inactive Project, default: true |
+
 
 ## TimeCards 
 
@@ -133,15 +136,15 @@ ___
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | uCourseID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
 | FK | courseID | Int | | Course ID |
+| | isActive | boolean| | Active/Inactive Project, default: true |
+
 
 ## UserGroups 
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
-| PK | uGroupID | Int | | Identity / Auto Increment column |
 | FK | userID | Int | | User ID |
 | FK | groupID | Int | | Group ID | 
 
