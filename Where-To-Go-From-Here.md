@@ -1,0 +1,1 @@
+At this point, all the suggestions in here are totally up to you. You don't have to do any of this if you don't want to. These are just things that the 2020 Summer class noticed that need to have more detail 
