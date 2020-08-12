@@ -97,6 +97,7 @@ If you run into setup issues they are likely due to one of the following:
           this issue is to create ignored scripts that are used by the dev environment and alter some of the runtime
           settings, then ignore these files after changing the runtime and creating default files that will be checked
           in to the version control repository.
+
 If you are still having problems after doing the above try to run the following commands from the following locations.
 * Run 'docker-compose up' from the TimeTracker folder in terminal or command prompt. You should see something like this after the command has successfully ran "database system is ready to accept connections".
 * Run 'dotnet ef database update' from TimeCats.web folder in terminal or command prompt. What you should see after running is "Build Successful"
