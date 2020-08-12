@@ -8,3 +8,5 @@ These evals are something that Brad has been wanting to implement and the group 
 (I don't care to make this any better... sorry!)
 
 # User Roles
+
+In hopes to define User Roles in the system and to give you guys some headway on what you are up against with this project. Here is some documentation for this project. Enjoy!
