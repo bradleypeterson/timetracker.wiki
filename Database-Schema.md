@@ -38,7 +38,7 @@ ___
 | | description | Nvarchar(MAX) | Y | Course Description |
 | | isActive | boolean | | Active Course, Default: 1 |
 
-## Eval (Not yet implemented)
+## Eval 
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ ___
 | | number | Int | Y | Evaluation Number |
 | | isComplete | Bit | | Is/IsNot Complete, default: 0 |
 
-## EvalTemplate (Not yet implemented)
+## EvalTemplate 
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -57,8 +57,7 @@ ___
 | FK | userID | Int | | User ID |
 | | templateName | Varchar(50) | Y | Evaluation Template Name |
 
-## EvalResponse (Not yet implemented)
-
+## EvalResponse 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
 | PK | evalResponseID | Int | | Identity / Auto Increment column |
@@ -66,7 +65,7 @@ ___
 | FK | evalTemplateQuestionID | Int | | Evaluation Template Question ID |
 | FK | userID | Int | | User ID |
 
-## EvalTemplateQuestion (Not yet implemented)
+## EvalTemplateQuestion 
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
@@ -77,7 +76,7 @@ ___
 | | questionText | Varchar(MAX) | Y | Question Body |
 | | number | Int | Y | Number |  
 
-## EvalTemplateQuestionCategory (Not yet implemented)
+## EvalTemplateQuestionCategory 
 
 | Key | Name | Data Type | Nullable | Description / Attributes |
 | --- | --- | --- | --- | --- |
