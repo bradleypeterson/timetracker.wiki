@@ -1,3 +1,12 @@
+# Angular
+The highest priority is that Angular will be deprecated to a new angular that utilizes type script. My recommendation is to learn the new angular language first, and start a new project. Then, from there try to transfer as much functionality from the old project to the new project. (Apparently the previous group did some of the new angular. I couldn't find the code.)
+
+# Functionality Issues (Old Angular)
+There is many hands that have held this project so it gets messy fast but all is not lost.
+Database issues:
+ 
+
+
 At this point, all the suggestions in here are totally up to you. You don't have to do any of this if you don't want to. These are just things that the 2020 Summer class went over at the end of the semester and we would like to pass our knowledge down to you.
 
 # Evaluation
